@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TravelEase | สัมผัสประสบการณ์ใหม่ในการเดินทาง</title>
+    <link rel="stylesheet" href="AS6_68420647.css">
+    <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">Travel<span>Ease</span></div>
+        <ul class="nav-links">
+            <li><a href="#">หน้าแรก</a></li>
+            <li><a href="#">ที่เที่ยว</a></li>
+            <li><button id="dark-mode-toggle" class="mode-btn">🌙 โหมดมืด</button></li>
+        </ul>
+    </nav>
+
+    <header class="hero">
+        <div class="hero-content">
+            <h1>ค้นพบการผจญภัยครั้งใหม่</h1>
+            <p>เลือกจุดหมายปลายทางที่ใช่ ในสไตล์ที่เป็นคุณ</p>
+            <div class="search-box">
+                <input type="text" id="searchInput" placeholder="ค้นหาชื่อเมืองหรือประเทศ..." onkeyup="filterDestinations()">
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <h2 class="section-title">สถานที่ยอดนิยม</h2>
+        
+        <div class="card-grid" id="cardContainer">
+            <div class="card card-item">
+                <div class="img-container">
+                    <img src="https://painaikandee.com/wp-content/uploads/2022/04/Doi-Inthanon.jpg" alt="เชียงใหม่">
+                </div>
+                <div class="card-info">
+                    <h3 class="city-name">เชียงใหม่, ไทย</h3>
+                    <p>สัมผัสอากาศหนาวและวัฒนธรรมล้านนาที่งดงาม</p>
+                    <div class="card-footer">
+                        <span class="price">฿2,500</span>
+                        <button class="btn-sm">จองเลย</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card card-item">
+                <div class="img-container">
+                    <img src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?w=600" alt="โตเกียว">
+                </div>
+                <div class="card-info">
+                    <h3 class="city-name">โตเกียว, ญี่ปุ่น</h3>
+                    <p>เดินเล่นย่านชิบูย่า ชมซากุระและแสงสีเสียง</p>
+                    <div class="card-footer">
+                        <span class="price">฿18,900</span>
+                        <button class="btn-sm">จองเลย</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card card-item">
+                <div class="img-container">
+                    <img src="https://images.unsplash.com/photo-1533929736458-ca588d08c8be?w=600" alt="ลอนดอน">
+                </div>
+                <div class="card-info">
+                    <h3 class="city-name">ลอนดอน, อังกฤษ</h3>
+                    <p>ชมหอนาฬิกา Big Ben และแม่น้ำเทมส์สุดคลาสสิก</p>
+                    <div class="card-footer">
+                        <span class="price">฿35,000</span>
+                        <button class="btn-sm">จองเลย</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card card-item">
+                <div class="img-container">
+                    <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?w=600" alt="ปารีส">
+                </div>
+                <div class="card-info">
+                    <h3 class="city-name">ปารีส, ฝรั่งเศส</h3>
+                    <p>ดินแดนแห่งความโรแมนติกและหอไอเฟล</p>
+                    <div class="card-footer">
+                        <span class="price">฿32,500</span>
+                        <button class="btn-sm">จองเลย</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <p id="noResult" style="display: none; text-align: center; margin-top: 20px;">ไม่พบสถานที่ที่คุณค้นหา...</p>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 TravelEase Project. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
